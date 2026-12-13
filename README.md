@@ -1,11 +1,30 @@
 # Organic Store: Organic Food E-commerce for Bangladesh
 
+[![tests](https://github.com/nmadhurzo/cse370-project/actions/workflows/tests.yml/badge.svg)](https://github.com/nmadhurzo/cse370-project/actions/workflows/tests.yml)
+![PHP 8.4](https://img.shields.io/badge/PHP-8.4-777BB4?logo=php&logoColor=white)
+![Laravel 13](https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white)
+![MySQL 8](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white)
+
 A full-stack online shop for organic food in Bangladesh, built with Laravel for the **CSE370** course project.
 Customers browse farm products, fill a cart, check out with Cash on Delivery or (simulated) bKash/Nagad, and track their orders.
 Shop staff manage orders, products, stock and customers from an admin panel with sales analytics.
 
 > "Organic Store" is a placeholder name. Prices are in Bangladeshi Taka (৳).
 > bKash and Nagad payments are **simulated**: no real money moves and no real payment service is contacted.
+
+![Home page](docs/screenshots/home.jpg)
+
+## Screenshots
+
+| Catalogue | Product page |
+|---|---|
+| ![Catalogue](docs/screenshots/products.jpg) | ![Product page](docs/screenshots/product.jpg) |
+| **Cart with the bill** | **Order page** |
+| ![Cart](docs/screenshots/cart.jpg) | ![Order page](docs/screenshots/order.jpg) |
+| **Admin dashboard** | **Admin order view** |
+| ![Admin dashboard](docs/screenshots/admin-dashboard.jpg) | ![Admin order view](docs/screenshots/admin-order.jpg) |
+
+<p align="center"><img src="docs/screenshots/mobile.jpg" alt="Store on a phone" width="260"></p>
 
 ## Features
 
@@ -47,7 +66,7 @@ Shop staff manage orders, products, stock and customers from an admin panel with
 | Database | MySQL 8 |
 | Frontend | Blade templates, Bootstrap 5.3 and Bootstrap Icons (from a CDN, no build step), a little plain JavaScript |
 | PDF | barryvdh/laravel-dompdf |
-| Tests | PHPUnit (220+ feature tests) |
+| Tests | PHPUnit (220+ feature tests), run on every push with GitHub Actions |
 
 ## Getting started
 
@@ -134,6 +153,7 @@ database/seeders/      Sample data, plus photos/ (the product photos)
 resources/views/       Blade templates (store, checkout, orders, admin, PDF invoice)
 public/css/store.css   All styling
 public/js/cart.js      Add to cart without reloading
+docs/screenshots/      Screenshots used in this README
 tests/Feature/         Feature tests for every flow
 ```
 
